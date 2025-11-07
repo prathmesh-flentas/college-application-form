@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Application Form</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>College Application Form</h1>
+    <form action="<%= student ? '/update/' + student.id : '/submit' %>" method="POST">
+      <input type="text" name="name" placeholder="Full Name" value="<%= student ? student.name : '' %>" required>
+      <input type="email" name="email" placeholder="Email Address" value="<%= student ? student.email : '' %>" required>
+      <input type="text" name="course" placeholder="Course Name" value="<%= student ? student.course : '' %>" required>
+      <button type="submit"><%= student ? 'Update' : 'Submit' %></button>
+    </form>
+    <a href="/records" class="button">View Records</a>
+  </div>
+</body>
+</html>
+

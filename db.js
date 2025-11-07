@@ -6,6 +6,10 @@ const pool = new Pool({
   database: 'college_app',
   password: 'Prathmesh123',
   port: 5432,
+  ssl: {
+    require: true,
+    rejectUnauthorized: false
+  }
 });
 
 module.exports = pool;
